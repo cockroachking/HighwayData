@@ -17,30 +17,30 @@
 38 http://www.openstreetmap.org/?lat=39.413723&lon=-74.553335
 40 http://www.openstreetmap.org/?lat=39.451726&lon=-74.536456
 FraSinSA http://www.openstreetmap.org/?lat=39.470119&lon=-74.529128
-41 http://www.openstreetmap.org/?lat=39.474419&lon=-74.527608
-44 http://www.openstreetmap.org/?lat=39.505731&lon=-74.519244
+41 http://www.openstreetmap.org/?lat=39.474415&lon=-74.527626
+44 http://www.openstreetmap.org/?lat=39.505678&lon=-74.519228
 +x0072 http://www.openstreetmap.org/?lat=39.521711&lon=-74.514492
 48 http://www.openstreetmap.org/?lat=39.547190&lon=-74.466759
 50 http://www.openstreetmap.org/?lat=39.580201&lon=-74.457221
 52 http://www.openstreetmap.org/?lat=39.604318&lon=-74.435098
-58 http://www.openstreetmap.org/?lat=39.653681&lon=-74.344225
+58 http://www.openstreetmap.org/?lat=39.653705&lon=-74.344244
 +x0096 http://www.openstreetmap.org/?lat=39.666804&lon=-74.317381
 63 http://www.openstreetmap.org/?lat=39.711810&lon=-74.279589
-67 http://www.openstreetmap.org/?lat=39.759247&lon=-74.250466
-69 http://www.openstreetmap.org/?lat=39.795676&lon=-74.236011
+67 http://www.openstreetmap.org/?lat=39.759264&lon=-74.250417
+69 http://www.openstreetmap.org/?lat=39.795715&lon=-74.235933
 74 http://www.openstreetmap.org/?lat=39.863653&lon=-74.219612
 CelCruzSA http://www.openstreetmap.org/?lat=39.873590&lon=-74.214910
 77 http://www.openstreetmap.org/?lat=39.892697&lon=-74.212475
 77A http://www.openstreetmap.org/?lat=39.904397&lon=-74.212000
-80 http://www.openstreetmap.org/?lat=39.942379&lon=-74.208838
-81 http://www.openstreetmap.org/?lat=39.956621&lon=-74.206333
+80 http://www.openstreetmap.org/?lat=39.942406&lon=-74.208867
+81 http://www.openstreetmap.org/?lat=39.956619&lon=-74.206330
 82 http://www.openstreetmap.org/?lat=39.963932&lon=-74.206665
 83 http://www.openstreetmap.org/?lat=39.988239&lon=-74.210761
 +x0137 http://www.openstreetmap.org/?lat=40.013932&lon=-74.186887
 89A +88 http://www.openstreetmap.org/?lat=40.054590&lon=-74.168165
-89C http://www.openstreetmap.org/?lat=40.065707&lon=-74.162183
-90 http://www.openstreetmap.org/?lat=40.077979&lon=-74.155792
-91 http://www.openstreetmap.org/?lat=40.097330&lon=-74.142520
+89C http://www.openstreetmap.org/?lat=40.065670&lon=-74.162170
+90 http://www.openstreetmap.org/?lat=40.077973&lon=-74.155797
+91 http://www.openstreetmap.org/?lat=40.097307&lon=-74.142528
 98A http://www.openstreetmap.org/?lat=40.162354&lon=-74.102327
 98 http://www.openstreetmap.org/?lat=40.170386&lon=-74.100278
 100A +100 http://www.openstreetmap.org/?lat=40.213893&lon=-74.098282
@@ -49,7 +49,7 @@ CelCruzSA http://www.openstreetmap.org/?lat=39.873590&lon=-74.214910
 +x0167 http://www.openstreetmap.org/?lat=40.268135&lon=-74.078321
 105A http://www.openstreetmap.org/?lat=40.280698&lon=-74.084592
 105 http://www.openstreetmap.org/?lat=40.283261&lon=-74.086690
-109 http://www.openstreetmap.org/?lat=40.336827&lon=-74.100289
+109 http://www.openstreetmap.org/?lat=40.336807&lon=-74.100259
 114 http://www.openstreetmap.org/?lat=40.374618&lon=-74.146946
 116 http://www.openstreetmap.org/?lat=40.388973&lon=-74.178977
 117 http://www.openstreetmap.org/?lat=40.418368&lon=-74.206789
@@ -62,7 +62,7 @@ BonJoviSA http://www.openstreetmap.org/?lat=40.465715&lon=-74.288220
 125 http://www.openstreetmap.org/?lat=40.495165&lon=-74.300419
 127 http://www.openstreetmap.org/?lat=40.519321&lon=-74.301205
 127A http://www.openstreetmap.org/?lat=40.528644&lon=-74.298086
-127B http://www.openstreetmap.org/?lat=40.534491&lon=-74.301610
+127B http://www.openstreetmap.org/?lat=40.534512&lon=-74.301610
 129 http://www.openstreetmap.org/?lat=40.538552&lon=-74.306398
 130 http://www.openstreetmap.org/?lat=40.552734&lon=-74.317196
 131A http://www.openstreetmap.org/?lat=40.562124&lon=-74.322349
@@ -72,7 +72,7 @@ BonJoviSA http://www.openstreetmap.org/?lat=40.465715&lon=-74.288220
 135 http://www.openstreetmap.org/?lat=40.626931&lon=-74.304421
 136 http://www.openstreetmap.org/?lat=40.641898&lon=-74.288971
 137 http://www.openstreetmap.org/?lat=40.658506&lon=-74.287209
-138 http://www.openstreetmap.org/?lat=40.679900&lon=-74.278058
+138 http://www.openstreetmap.org/?lat=40.679922&lon=-74.278044
 139 http://www.openstreetmap.org/?lat=40.689502&lon=-74.270711
 140 http://www.openstreetmap.org/?lat=40.694592&lon=-74.261731
 141 http://www.openstreetmap.org/?lat=40.697879&lon=-74.255503
@@ -84,8 +84,8 @@ BonJoviSA http://www.openstreetmap.org/?lat=40.465715&lon=-74.288220
 144 http://www.openstreetmap.org/?lat=40.741162&lon=-74.215495
 145 http://www.openstreetmap.org/?lat=40.756110&lon=-74.209924
 147 http://www.openstreetmap.org/?lat=40.771858&lon=-74.204680
-148 http://www.openstreetmap.org/?lat=40.789540&lon=-74.195424
-149 http://www.openstreetmap.org/?lat=40.799269&lon=-74.189188
+148 http://www.openstreetmap.org/?lat=40.789552&lon=-74.195440
+149 http://www.openstreetmap.org/?lat=40.799246&lon=-74.189137
 150 http://www.openstreetmap.org/?lat=40.810147&lon=-74.180790
 151 http://www.openstreetmap.org/?lat=40.828671&lon=-74.176764
 ConChuSA http://www.openstreetmap.org/?lat=40.836864&lon=-74.179586
@@ -102,7 +102,7 @@ ConChuSA http://www.openstreetmap.org/?lat=40.836864&lon=-74.179586
 163 http://www.openstreetmap.org/?lat=40.939134&lon=-74.071251
 165 http://www.openstreetmap.org/?lat=40.963648&lon=-74.065307
 166 http://www.openstreetmap.org/?lat=40.976816&lon=-74.070573
-168 http://www.openstreetmap.org/?lat=40.998865&lon=-74.071431
+168 http://www.openstreetmap.org/?lat=40.998863&lon=-74.071431
 171 http://www.openstreetmap.org/?lat=41.036862&lon=-74.071999
 172 http://www.openstreetmap.org/?lat=41.055376&lon=-74.065667
 NJ/NY http://www.openstreetmap.org/?lat=41.066151&lon=-74.057078

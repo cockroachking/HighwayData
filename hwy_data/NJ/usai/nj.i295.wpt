@@ -1,8 +1,8 @@
 DE/NJ +0 http://www.openstreetmap.org/?lat=39.685558&lon=-75.509076
 1 http://www.openstreetmap.org/?lat=39.680133&lon=-75.492712
-1C http://www.openstreetmap.org/?lat=39.677113&lon=-75.486082
-2A +2 http://www.openstreetmap.org/?lat=39.678998&lon=-75.484086
-2B http://www.openstreetmap.org/?lat=39.683263&lon=-75.480835
+1C http://www.openstreetmap.org/?lat=39.677109&lon=-75.486103
+2A +2 http://www.openstreetmap.org/?lat=39.678988&lon=-75.484105
+2B http://www.openstreetmap.org/?lat=39.683252&lon=-75.480849
 4 http://www.openstreetmap.org/?lat=39.708596&lon=-75.446347
 7 http://www.openstreetmap.org/?lat=39.732569&lon=-75.405975
 10 http://www.openstreetmap.org/?lat=39.761793&lon=-75.360970
@@ -20,7 +20,7 @@ DE/NJ +0 http://www.openstreetmap.org/?lat=39.685558&lon=-75.509076
 22 http://www.openstreetmap.org/?lat=39.855298&lon=-75.164984
 23 http://www.openstreetmap.org/?lat=39.861142&lon=-75.147230
 24A http://www.openstreetmap.org/?lat=39.859945&lon=-75.137199
-24B http://www.openstreetmap.org/?lat=39.859690&lon=-75.135686
+24B http://www.openstreetmap.org/?lat=39.859651&lon=-75.135737
 25 http://www.openstreetmap.org/?lat=39.858972&lon=-75.125166
 26 http://www.openstreetmap.org/?lat=39.868273&lon=-75.101632
 26A http://www.openstreetmap.org/?lat=39.875798&lon=-75.102459
@@ -28,13 +28,13 @@ DE/NJ +0 http://www.openstreetmap.org/?lat=39.685558&lon=-75.509076
 29 http://www.openstreetmap.org/?lat=39.874961&lon=-75.046492
 30 http://www.openstreetmap.org/?lat=39.872333&lon=-75.037536
 31 http://www.openstreetmap.org/?lat=39.874027&lon=-75.018119
-32 http://www.openstreetmap.org/?lat=39.881050&lon=-75.009775
+32 http://www.openstreetmap.org/?lat=39.881038&lon=-75.009767
 34 http://www.openstreetmap.org/?lat=39.909055&lon=-74.984248
 36 http://www.openstreetmap.org/?lat=39.934797&lon=-74.965851
 40 http://www.openstreetmap.org/?lat=39.967159&lon=-74.911265
 43 http://www.openstreetmap.org/?lat=39.991989&lon=-74.877448
 45 http://www.openstreetmap.org/?lat=40.009145&lon=-74.851334
-47 http://www.openstreetmap.org/?lat=40.044636&lon=-74.834361
+47 http://www.openstreetmap.org/?lat=40.044631&lon=-74.834364
 52 http://www.openstreetmap.org/?lat=40.083588&lon=-74.760890
 56 http://www.openstreetmap.org/?lat=40.125462&lon=-74.716832
 57 http://www.openstreetmap.org/?lat=40.135359&lon=-74.715652
@@ -42,16 +42,16 @@ DE/NJ +0 http://www.openstreetmap.org/?lat=39.685558&lon=-75.509076
 61 http://www.openstreetmap.org/?lat=40.199326&lon=-74.712135
 62 http://www.openstreetmap.org/?lat=40.205394&lon=-74.708101
 63 http://www.openstreetmap.org/?lat=40.233184&lon=-74.700530
-64 http://www.openstreetmap.org/?lat=40.242546&lon=-74.701283
+64 http://www.openstreetmap.org/?lat=40.242527&lon=-74.701283
 65 http://www.openstreetmap.org/?lat=40.251224&lon=-74.696973
 67 +I-295 http://www.openstreetmap.org/?lat=40.283434&lon=-74.696101
-68A +8A http://www.openstreetmap.org/?lat=40.286026&lon=-74.713125
-68B http://www.openstreetmap.org/?lat=40.285500&lon=-74.723900
+68A +8A http://www.openstreetmap.org/?lat=40.286030&lon=-74.713112
+68B http://www.openstreetmap.org/?lat=40.285464&lon=-74.723825
 69 http://www.openstreetmap.org/?lat=40.285750&lon=-74.732394
 71 http://www.openstreetmap.org/?lat=40.287602&lon=-74.759632
 72 http://www.openstreetmap.org/?lat=40.290615&lon=-74.784491
 73 http://www.openstreetmap.org/?lat=40.289419&lon=-74.811254
-75 http://www.openstreetmap.org/?lat=40.276773&lon=-74.828117
+75 http://www.openstreetmap.org/?lat=40.276780&lon=-74.828117
 75A http://www.openstreetmap.org/?lat=40.261162&lon=-74.843387
 76 http://www.openstreetmap.org/?lat=40.260314&lon=-74.844532
 NJ/PA +PA/NJ http://www.openstreetmap.org/?lat=40.259128&lon=-74.846844
