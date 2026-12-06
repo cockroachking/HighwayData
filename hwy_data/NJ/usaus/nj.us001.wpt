@@ -9,18 +9,18 @@ MulSt http://www.openstreetmap.org/?lat=40.238549&lon=-74.741766
 US1Bus_S http://www.openstreetmap.org/?lat=40.240103&lon=-74.739196
 WhiRd http://www.openstreetmap.org/?lat=40.248415&lon=-74.727663
 US1Bus_N http://www.openstreetmap.org/?lat=40.269631&lon=-74.712771
-CR546 http://www.openstreetmap.org/?lat=40.275120&lon=-74.706184
+CR546 http://www.openstreetmap.org/?lat=40.275104&lon=-74.706176
 I-295 +I-95/295 http://www.openstreetmap.org/?lat=40.283434&lon=-74.696101
 QuaBriMall http://www.openstreetmap.org/?lat=40.291819&lon=-74.685965
-CR533 http://www.openstreetmap.org/?lat=40.297708&lon=-74.678868
+CR533 http://www.openstreetmap.org/?lat=40.297714&lon=-74.678844
 MeaRd http://www.openstreetmap.org/?lat=40.311933&lon=-74.661654
 AleRd http://www.openstreetmap.org/?lat=40.327086&lon=-74.643401
-CR571 http://www.openstreetmap.org/?lat=40.331476&lon=-74.638021
+CR571 http://www.openstreetmap.org/?lat=40.331476&lon=-74.638048
 ScuMillRd http://www.openstreetmap.org/?lat=40.344077&lon=-74.622772
 ForRd http://www.openstreetmap.org/?lat=40.348883&lon=-74.616909
 ColRd http://www.openstreetmap.org/?lat=40.357110&lon=-74.606899
 RidRd http://www.openstreetmap.org/?lat=40.366403&lon=-74.595650
-CR522 http://www.openstreetmap.org/?lat=40.386497&lon=-74.571113
+CR522 http://www.openstreetmap.org/?lat=40.386523&lon=-74.571132
 NewRd http://www.openstreetmap.org/?lat=40.397831&lon=-74.557313
 BeeRd http://www.openstreetmap.org/?lat=40.414078&lon=-74.537513
 FinLn http://www.openstreetmap.org/?lat=40.431630&lon=-74.516015
@@ -31,15 +31,15 @@ US130/171 http://www.openstreetmap.org/?lat=40.462746&lon=-74.455228
 MilRd http://www.openstreetmap.org/?lat=40.464754&lon=-74.447933
 ColFarmRd http://www.openstreetmap.org/?lat=40.467439&lon=-74.438054
 RydLn http://www.openstreetmap.org/?lat=40.474724&lon=-74.427604
-NJ18 http://www.openstreetmap.org/?lat=40.483229&lon=-74.418291
+NJ18 http://www.openstreetmap.org/?lat=40.483240&lon=-74.418289
 FoxRd http://www.openstreetmap.org/?lat=40.495397&lon=-74.412428
-CR514_S http://www.openstreetmap.org/?lat=40.499825&lon=-74.407023
-CR529 http://www.openstreetmap.org/?lat=40.504149&lon=-74.398808
+CR514_S http://www.openstreetmap.org/?lat=40.499828&lon=-74.407048
+CR529 http://www.openstreetmap.org/?lat=40.504180&lon=-74.398792
 OldPostRd_S http://www.openstreetmap.org/?lat=40.510616&lon=-74.385794
 OldPostRd_N http://www.openstreetmap.org/?lat=40.515153&lon=-74.374939
-CR531 http://www.openstreetmap.org/?lat=40.525417&lon=-74.358416
+CR531 http://www.openstreetmap.org/?lat=40.525413&lon=-74.358433
 I-287 http://www.openstreetmap.org/?lat=40.528322&lon=-74.354455
-CR501 http://www.openstreetmap.org/?lat=40.536073&lon=-74.343871
+CR501 http://www.openstreetmap.org/?lat=40.536073&lon=-74.343801
 MenParkDr http://www.openstreetmap.org/?lat=40.542977&lon=-74.334435
 ParRd http://www.openstreetmap.org/?lat=40.544987&lon=-74.331138
 GarStaPkwy http://www.openstreetmap.org/?lat=40.552734&lon=-74.317196
@@ -50,7 +50,7 @@ NJ35 http://www.openstreetmap.org/?lat=40.571653&lon=-74.292802
 AveSt http://www.openstreetmap.org/?lat=40.580255&lon=-74.284838
 RodSt http://www.openstreetmap.org/?lat=40.586806&lon=-74.279171
 RanAve http://www.openstreetmap.org/?lat=40.594979&lon=-74.272996
-CR514_N http://www.openstreetmap.org/?lat=40.600602&lon=-74.268968
+CR514_N http://www.openstreetmap.org/?lat=40.600600&lon=-74.268968
 GraAve +EGraAve http://www.openstreetmap.org/?lat=40.606714&lon=-74.261704
 StiSt +SStiSt http://www.openstreetmap.org/?lat=40.622636&lon=-74.246939
 WoodAve http://www.openstreetmap.org/?lat=40.626549&lon=-74.243344
@@ -94,7 +94,7 @@ HomAve http://www.openstreetmap.org/?lat=40.842525&lon=-73.994510
 PalBlvd +EPalBlvd http://www.openstreetmap.org/?lat=40.846383&lon=-73.990554
 NJ63 http://www.openstreetmap.org/?lat=40.852226&lon=-73.984927
 MainSt http://www.openstreetmap.org/?lat=40.857959&lon=-73.980461
-I-95(72) http://www.openstreetmap.org/?lat=40.857511&lon=-73.973892
+I-95(72) http://www.openstreetmap.org/?lat=40.857523&lon=-73.973884
 I-95(73) http://www.openstreetmap.org/?lat=40.854644&lon=-73.967927
 I-95(74) http://www.openstreetmap.org/?lat=40.853735&lon=-73.963236
 NJ/NY http://www.openstreetmap.org/?lat=40.851624&lon=-73.952496

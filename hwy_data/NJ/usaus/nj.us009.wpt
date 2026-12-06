@@ -15,47 +15,47 @@ SwaGosRd http://www.openstreetmap.org/?lat=39.121793&lon=-74.791604
 AvaBlvd http://www.openstreetmap.org/?lat=39.129325&lon=-74.780626
 NJ83 http://www.openstreetmap.org/?lat=39.150940&lon=-74.762993
 SeaIsleBlvd http://www.openstreetmap.org/?lat=39.176478&lon=-74.733612
-CR550 http://www.openstreetmap.org/?lat=39.182953&lon=-74.726818
+CR550 http://www.openstreetmap.org/?lat=39.182938&lon=-74.726818
 NJ50 http://www.openstreetmap.org/?lat=39.208594&lon=-74.704191
 ButRd http://www.openstreetmap.org/?lat=39.238097&lon=-74.676250
 RooBlvd_W +RooBlvd +CR623 http://www.openstreetmap.org/?lat=39.264679&lon=-74.647210
 Gar(25) http://www.openstreetmap.org/?lat=39.262075&lon=-74.642959
 Gar(29) http://www.openstreetmap.org/?lat=39.308294&lon=-74.618486
-CR559 http://www.openstreetmap.org/?lat=39.312156&lon=-74.612829
+CR559 http://www.openstreetmap.org/?lat=39.312177&lon=-74.612843
 NJ52 http://www.openstreetmap.org/?lat=39.315925&lon=-74.605362
-CR559A http://www.openstreetmap.org/?lat=39.331804&lon=-74.591919
+CR559Alt +CR559A http://www.openstreetmap.org/?lat=39.426203&lon=-74.701517
 MillRd http://www.openstreetmap.org/?lat=39.369133&lon=-74.559805
-CR563 http://www.openstreetmap.org/?lat=39.375213&lon=-74.553461
+CR563 http://www.openstreetmap.org/?lat=39.375298&lon=-74.553456
 US40/322 http://www.openstreetmap.org/?lat=39.391570&lon=-74.530636
 WasAve_Ple +WWasAve http://www.openstreetmap.org/?lat=39.394316&lon=-74.528951
 AtlCityExpy http://www.openstreetmap.org/?lat=39.402058&lon=-74.524131
 DelRd +WDelRd http://www.openstreetmap.org/?lat=39.407857&lon=-74.520175
 US30 http://www.openstreetmap.org/?lat=39.428012&lon=-74.505525
 NJ157 http://www.openstreetmap.org/?lat=39.432961&lon=-74.489330
-CR561 http://www.openstreetmap.org/?lat=39.449584&lon=-74.471525
-CR561Byp http://www.openstreetmap.org/?lat=39.487632&lon=-74.458618
-CR561A http://www.openstreetmap.org/?lat=39.493971&lon=-74.457736
+CR561 http://www.openstreetmap.org/?lat=39.449589&lon=-74.471547
+CR561Byp http://www.openstreetmap.org/?lat=39.487296&lon=-74.458659
+CR561Alt +CR561A http://www.openstreetmap.org/?lat=39.494001&lon=-74.457755
 CR575 http://www.openstreetmap.org/?lat=39.542976&lon=-74.463326
 OldNYRd_S http://www.openstreetmap.org/?lat=39.544116&lon=-74.462516
 Gar(48) +GSP(48) http://www.openstreetmap.org/?lat=39.547190&lon=-74.466759
 Gar(50) +GSP(50) +GSPkwy_New http://www.openstreetmap.org/?lat=39.580201&lon=-74.457221
 OldNYRd_N http://www.openstreetmap.org/?lat=39.582961&lon=-74.462070
-CR542 http://www.openstreetmap.org/?lat=39.591012&lon=-74.459742
+CR542 http://www.openstreetmap.org/?lat=39.591012&lon=-74.459783
 MapAve +MapAve_New http://www.openstreetmap.org/?lat=39.592432&lon=-74.451178
 EGreRd http://www.openstreetmap.org/?lat=39.593652&lon=-74.436750
 MatRd http://www.openstreetmap.org/?lat=39.596977&lon=-74.383487
 StaRd http://www.openstreetmap.org/?lat=39.601712&lon=-74.353513
 GreBayBlvd http://www.openstreetmap.org/?lat=39.601365&lon=-74.344574
-CR539 http://www.openstreetmap.org/?lat=39.603316&lon=-74.340186
+CR539 http://www.openstreetmap.org/?lat=39.603334&lon=-74.340177
 ParDr http://www.openstreetmap.org/?lat=39.627003&lon=-74.314758
 CoxAve http://www.openstreetmap.org/?lat=39.649133&lon=-74.295983
 MayLanRd http://www.openstreetmap.org/?lat=39.677931&lon=-74.273248
 NJ72 http://www.openstreetmap.org/?lat=39.694157&lon=-74.260384
 HilBlvd http://www.openstreetmap.org/?lat=39.706198&lon=-74.253311
 GeoBlvd http://www.openstreetmap.org/?lat=39.732367&lon=-74.237548
-CR554 http://www.openstreetmap.org/?lat=39.753249&lon=-74.223086
+CR554 http://www.openstreetmap.org/?lat=39.753271&lon=-74.223096
 BayShoDr http://www.openstreetmap.org/?lat=39.768053&lon=-74.213510
-CR532 http://www.openstreetmap.org/?lat=39.791356&lon=-74.195464
+CR532 http://www.openstreetmap.org/?lat=39.791342&lon=-74.195496
 BeaBlvd http://www.openstreetmap.org/?lat=39.823718&lon=-74.202486
 LacRd http://www.openstreetmap.org/?lat=39.839971&lon=-74.191210
 HaiSt http://www.openstreetmap.org/?lat=39.856869&lon=-74.178985
@@ -65,38 +65,38 @@ OceGateDr http://www.openstreetmap.org/?lat=39.916081&lon=-74.154652
 JFKenBlvd http://www.openstreetmap.org/?lat=39.927975&lon=-74.173486
 NJ166 http://www.openstreetmap.org/?lat=39.937559&lon=-74.186468
 SurfAve http://www.openstreetmap.org/?lat=39.940177&lon=-74.197237
-CR530_E http://www.openstreetmap.org/?lat=39.942768&lon=-74.207851
-Gar(80) +GSPkwy_STo http://www.openstreetmap.org/?lat=39.942379&lon=-74.208838
-Gar(81) http://www.openstreetmap.org/?lat=39.956621&lon=-74.206333
+CR530_E http://www.openstreetmap.org/?lat=39.942721&lon=-74.207987
+Gar(80) +GSPkwy_STo http://www.openstreetmap.org/?lat=39.942406&lon=-74.208867
+Gar(81) http://www.openstreetmap.org/?lat=39.956619&lon=-74.206330
 Gar(82) +NJ37 http://www.openstreetmap.org/?lat=39.963932&lon=-74.206665
 Gar(83) http://www.openstreetmap.org/?lat=39.988239&lon=-74.210761
-CR571 http://www.openstreetmap.org/?lat=39.992784&lon=-74.211300
+CR571 http://www.openstreetmap.org/?lat=39.992813&lon=-74.211316
 ChuRd http://www.openstreetmap.org/?lat=40.009232&lon=-74.215905
 CoxCroRd http://www.openstreetmap.org/?lat=40.030075&lon=-74.224051
 NJ70 http://www.openstreetmap.org/?lat=40.046805&lon=-74.221903
 ProSt http://www.openstreetmap.org/?lat=40.074153&lon=-74.217351
-CR528/547 http://www.openstreetmap.org/?lat=40.086430&lon=-74.215321
-NJ88 http://www.openstreetmap.org/?lat=40.089914&lon=-74.216273
-CR547_N http://www.openstreetmap.org/?lat=40.097771&lon=-74.217778
-CR526 http://www.openstreetmap.org/?lat=40.106211&lon=-74.219373
+CR528/547 http://www.openstreetmap.org/?lat=40.086428&lon=-74.215307
+NJ88 http://www.openstreetmap.org/?lat=40.089923&lon=-74.216281
+CR547_N http://www.openstreetmap.org/?lat=40.098752&lon=-74.217973
+CR526 http://www.openstreetmap.org/?lat=40.106203&lon=-74.219382
 LanMillRd http://www.openstreetmap.org/?lat=40.129535&lon=-74.223255
 AldRd http://www.openstreetmap.org/?lat=40.155153&lon=-74.229668
 I-195 http://www.openstreetmap.org/?lat=40.164707&lon=-74.235477
 WFarmRd http://www.openstreetmap.org/?lat=40.185425&lon=-74.249487
-CR524 http://www.openstreetmap.org/?lat=40.221393&lon=-74.267208
+CR524 http://www.openstreetmap.org/?lat=40.221385&lon=-74.267203
 NJ79 http://www.openstreetmap.org/?lat=40.240042&lon=-74.276049
 NJ33 http://www.openstreetmap.org/?lat=40.241768&lon=-74.278361
-CR537 http://www.openstreetmap.org/?lat=40.251752&lon=-74.286751
+CR537 http://www.openstreetmap.org/?lat=40.251719&lon=-74.286737
 NJ33Bus http://www.openstreetmap.org/?lat=40.259252&lon=-74.291482
-CR522 http://www.openstreetmap.org/?lat=40.267161&lon=-74.293901
+CR522 http://www.openstreetmap.org/?lat=40.267151&lon=-74.293858
 EFreRd http://www.openstreetmap.org/?lat=40.287035&lon=-74.294961
 TenRd http://www.openstreetmap.org/?lat=40.317923&lon=-74.305714
 UniHillRd http://www.openstreetmap.org/?lat=40.339150&lon=-74.307733
-CR520 http://www.openstreetmap.org/?lat=40.353169&lon=-74.306982
+CR520 http://www.openstreetmap.org/?lat=40.353118&lon=-74.306996
 NJ18 http://www.openstreetmap.org/?lat=40.369932&lon=-74.305231
 FerRd http://www.openstreetmap.org/?lat=40.384174&lon=-74.308243
 ThrLn http://www.openstreetmap.org/?lat=40.396666&lon=-74.307511
-CR516 http://www.openstreetmap.org/?lat=40.401652&lon=-74.306304
+CR516 http://www.openstreetmap.org/?lat=40.401652&lon=-74.306344
 NJ34 http://www.openstreetmap.org/?lat=40.437581&lon=-74.300706
 MelWay http://www.openstreetmap.org/?lat=40.446647&lon=-74.299695
 ErnRd http://www.openstreetmap.org/?lat=40.454419&lon=-74.296983
@@ -104,22 +104,22 @@ BorAve http://www.openstreetmap.org/?lat=40.467029&lon=-74.297377
 Gar(123) +GSPkwy_SAm http://www.openstreetmap.org/?lat=40.471645&lon=-74.295768
 NJ35_SAm +NJ35_S http://www.openstreetmap.org/?lat=40.477815&lon=-74.290736
 WasAve_Sou http://www.openstreetmap.org/?lat=40.478708&lon=-74.291798
-RarSt http://www.openstreetmap.org/?lat=40.483142&lon=-74.296696
+CR535 +RarSt http://www.openstreetmap.org/?lat=40.483138&lon=-74.296696
 NJ35_Say +NJ35_N http://www.openstreetmap.org/?lat=40.496364&lon=-74.298289
 SmiSt http://www.openstreetmap.org/?lat=40.515212&lon=-74.300178
 NJ440 +NJ440/GSPkwy http://www.openstreetmap.org/?lat=40.519270&lon=-74.300298
 NewBruAve http://www.openstreetmap.org/?lat=40.524905&lon=-74.299368
 Gar(127A) http://www.openstreetmap.org/?lat=40.528644&lon=-74.298086
-NJ184 http://www.openstreetmap.org/?lat=40.534548&lon=-74.297133
+NJ184 http://www.openstreetmap.org/?lat=40.534567&lon=-74.297149
 KingGeoRd +KingGeoPRd http://www.openstreetmap.org/?lat=40.537463&lon=-74.295776
-CR514_S http://www.openstreetmap.org/?lat=40.549986&lon=-74.290999
+CR514_S http://www.openstreetmap.org/?lat=40.549997&lon=-74.290994
 GreSt http://www.openstreetmap.org/?lat=40.560104&lon=-74.295945
 US1_S http://www.openstreetmap.org/?lat=40.566389&lon=-74.297353
 NJ35_Woo http://www.openstreetmap.org/?lat=40.571653&lon=-74.292802
 AveSt http://www.openstreetmap.org/?lat=40.580255&lon=-74.284838
 RodSt http://www.openstreetmap.org/?lat=40.586806&lon=-74.279171
 RanAve http://www.openstreetmap.org/?lat=40.594979&lon=-74.272996
-CR514_N http://www.openstreetmap.org/?lat=40.600602&lon=-74.268968
+CR514_N http://www.openstreetmap.org/?lat=40.600600&lon=-74.268968
 GraAve +EGraAve http://www.openstreetmap.org/?lat=40.606714&lon=-74.261704
 StiSt +SStiSt http://www.openstreetmap.org/?lat=40.622636&lon=-74.246939
 WoodAve http://www.openstreetmap.org/?lat=40.626549&lon=-74.243344
@@ -163,7 +163,7 @@ HomAve http://www.openstreetmap.org/?lat=40.842525&lon=-73.994510
 PalBlvd +EPalBlvd http://www.openstreetmap.org/?lat=40.846383&lon=-73.990554
 NJ63 http://www.openstreetmap.org/?lat=40.852226&lon=-73.984927
 MainSt http://www.openstreetmap.org/?lat=40.857959&lon=-73.980461
-I-95(72) http://www.openstreetmap.org/?lat=40.857511&lon=-73.973892
+I-95(72) http://www.openstreetmap.org/?lat=40.857523&lon=-73.973884
 I-95(73) http://www.openstreetmap.org/?lat=40.854644&lon=-73.967927
 I-95(74) http://www.openstreetmap.org/?lat=40.853735&lon=-73.963236
 NJ/NY http://www.openstreetmap.org/?lat=40.851624&lon=-73.952496
