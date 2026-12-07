@@ -1,25 +1,27 @@
-US206 http://www.openstreetmap.org/?lat=40.348280&lon=-74.664422
-CR583 http://www.openstreetmap.org/?lat=40.348494&lon=-74.663805
-CR571 http://www.openstreetmap.org/?lat=40.350385&lon=-74.657131
+US206 http://www.openstreetmap.org/?lat=40.348237&lon=-74.664438
+CR583 http://www.openstreetmap.org/?lat=40.348523&lon=-74.663746
+CR571 http://www.openstreetmap.org/?lat=40.350391&lon=-74.657115
 HarSt http://www.openstreetmap.org/?lat=40.353958&lon=-74.645512
 HeaRd http://www.openstreetmap.org/?lat=40.375621&lon=-74.613382
 ProBlvd http://www.openstreetmap.org/?lat=40.386446&lon=-74.595301
-CR518 http://www.openstreetmap.org/?lat=40.417503&lon=-74.585664
+CR518 http://www.openstreetmap.org/?lat=40.417501&lon=-74.585659
 NewRd http://www.openstreetmap.org/?lat=40.423912&lon=-74.571636
 BeeRd http://www.openstreetmap.org/?lat=40.433513&lon=-74.546769
 FinLn http://www.openstreetmap.org/?lat=40.441370&lon=-74.531478
 CozLn http://www.openstreetmap.org/?lat=40.461468&lon=-74.507038
 HowLn http://www.openstreetmap.org/?lat=40.474454&lon=-74.489577
 FraBlvd http://www.openstreetmap.org/?lat=40.483399&lon=-74.479524
-CR527 +CR514_W http://www.openstreetmap.org/?lat=40.496311&lon=-74.446168
-GeoSt +NJ171 http://www.openstreetmap.org/?lat=40.496701&lon=-74.444218
-NJ18 http://www.openstreetmap.org/?lat=40.497254&lon=-74.439948
-CR514_E http://www.openstreetmap.org/?lat=40.500841&lon=-74.423216
-CR529 http://www.openstreetmap.org/?lat=40.514313&lon=-74.403816
+CR527_N +CR527 +CR514_W http://www.openstreetmap.org/?lat=40.496315&lon=-74.446168
+CR527_S +GeoSt +NJ171 http://www.openstreetmap.org/?lat=40.496705&lon=-74.444295
+CR514_W http://www.openstreetmap.org/?lat=40.497133&lon=-74.440854
+NJ18 http://www.openstreetmap.org/?lat=40.497229&lon=-74.440058
+CR622 http://www.openstreetmap.org/?lat=40.497737&lon=-74.436361
+CR514_E http://www.openstreetmap.org/?lat=40.500831&lon=-74.423337
+CR529 http://www.openstreetmap.org/?lat=40.514319&lon=-74.403826
 I-287 http://www.openstreetmap.org/?lat=40.533596&lon=-74.376900
-CR501_E http://www.openstreetmap.org/?lat=40.538120&lon=-74.364124
-CR501_W +CR501_S http://www.openstreetmap.org/?lat=40.541395&lon=-74.365811
-CR531 http://www.openstreetmap.org/?lat=40.543605&lon=-74.362716
+CR501_E http://www.openstreetmap.org/?lat=40.538126&lon=-74.364095
+CR501_W +CR501_S http://www.openstreetmap.org/?lat=40.541397&lon=-74.365822
+CR531 http://www.openstreetmap.org/?lat=40.543615&lon=-74.362732
 ParRd http://www.openstreetmap.org/?lat=40.555947&lon=-74.345228
 WoodAve http://www.openstreetmap.org/?lat=40.566426&lon=-74.332469
 GarStaPkwy http://www.openstreetmap.org/?lat=40.570046&lon=-74.327727

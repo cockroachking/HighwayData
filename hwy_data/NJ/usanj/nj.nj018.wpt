@@ -5,28 +5,28 @@
 10 http://www.openstreetmap.org/?lat=40.228534&lon=-74.050019
 11 http://www.openstreetmap.org/?lat=40.250211&lon=-74.055394
 12 http://www.openstreetmap.org/?lat=40.259985&lon=-74.058487
-13A http://www.openstreetmap.org/?lat=40.276503&lon=-74.071493
+13A http://www.openstreetmap.org/?lat=40.276509&lon=-74.071503
 13B http://www.openstreetmap.org/?lat=40.280839&lon=-74.077463
 15A http://www.openstreetmap.org/?lat=40.280698&lon=-74.084592
 15B +15 http://www.openstreetmap.org/?lat=40.280893&lon=-74.088350
 +x0019 http://www.openstreetmap.org/?lat=40.282980&lon=-74.149947
 19 http://www.openstreetmap.org/?lat=40.274469&lon=-74.168213
 +x0024 http://www.openstreetmap.org/?lat=40.263121&lon=-74.200287
-22 http://www.openstreetmap.org/?lat=40.275480&lon=-74.221329
+22 http://www.openstreetmap.org/?lat=40.275472&lon=-74.221310
 25 http://www.openstreetmap.org/?lat=40.309574&lon=-74.250586
 29 http://www.openstreetmap.org/?lat=40.349637&lon=-74.284868
 30 http://www.openstreetmap.org/?lat=40.369932&lon=-74.305231
-CR516/527 http://www.openstreetmap.org/?lat=40.409101&lon=-74.360938
-MainSt http://www.openstreetmap.org/?lat=40.413661&lon=-74.367657
-CR535 http://www.openstreetmap.org/?lat=40.439629&lon=-74.393532
+CR516/527 http://www.openstreetmap.org/?lat=40.409087&lon=-74.360938
+CR527_N +MainSt http://www.openstreetmap.org/?lat=40.413698&lon=-74.367584
+CR535 NJ18 http://www.openstreetmap.org/?lat=40.439602&lon=-74.393462
 MilRd http://www.openstreetmap.org/?lat=40.442217&lon=-74.394562
-CR527 http://www.openstreetmap.org/?lat=40.463513&lon=-74.404494
-I-95 http://www.openstreetmap.org/?lat=40.477731&lon=-74.410505
-US1 http://www.openstreetmap.org/?lat=40.483229&lon=-74.418291
-NJ172 http://www.openstreetmap.org/?lat=40.486967&lon=-74.432545
+CR527_S +CR527 http://www.openstreetmap.org/?lat=40.463513&lon=-74.404508
+I-95 http://www.openstreetmap.org/?lat=40.477799&lon=-74.410290
+US1 http://www.openstreetmap.org/?lat=40.483240&lon=-74.418289
+NJ172 http://www.openstreetmap.org/?lat=40.486979&lon=-74.432547
 PaulRobBlvd http://www.openstreetmap.org/?lat=40.489686&lon=-74.437290
 NewSt http://www.openstreetmap.org/?lat=40.492695&lon=-74.438958
-NJ27 http://www.openstreetmap.org/?lat=40.497254&lon=-74.439948
+NJ27 http://www.openstreetmap.org/?lat=40.497229&lon=-74.440058
 GeoSt_E http://www.openstreetmap.org/?lat=40.503698&lon=-74.447179
 GeoSt_W http://www.openstreetmap.org/?lat=40.506590&lon=-74.453986
 +x0060 http://www.openstreetmap.org/?lat=40.507842&lon=-74.458020
