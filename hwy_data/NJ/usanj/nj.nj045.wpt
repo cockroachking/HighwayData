@@ -1,13 +1,13 @@
 NJ49 http://www.openstreetmap.org/?lat=39.571907&lon=-75.467094
-CR540_W http://www.openstreetmap.org/?lat=39.594985&lon=-75.442649
-CR540_E http://www.openstreetmap.org/?lat=39.600904&lon=-75.422425
+CR540_W http://www.openstreetmap.org/?lat=39.594983&lon=-75.442649
+CR540_E http://www.openstreetmap.org/?lat=39.600900&lon=-75.422430
 HaiNeckRd http://www.openstreetmap.org/?lat=39.628269&lon=-75.369220
 US40_W http://www.openstreetmap.org/?lat=39.646004&lon=-75.337761
 US40_E http://www.openstreetmap.org/?lat=39.651421&lon=-75.328011
 AubSt http://www.openstreetmap.org/?lat=39.657100&lon=-75.326155
 BypRd +SweRd http://www.openstreetmap.org/?lat=39.661887&lon=-75.320721
 HarRd http://www.openstreetmap.org/?lat=39.694890&lon=-75.278935
-CR538 http://www.openstreetmap.org/?lat=39.714845&lon=-75.248787
+CR538 http://www.openstreetmap.org/?lat=39.714829&lon=-75.248770
 NJ77 http://www.openstreetmap.org/?lat=39.731730&lon=-75.224268
 MillRd +MulHillRd +US322_E http://www.openstreetmap.org/?lat=39.737224&lon=-75.224687
 US322 +US322_W http://www.openstreetmap.org/?lat=39.742810&lon=-75.224794
@@ -18,8 +18,9 @@ CR553Alt http://www.openstreetmap.org/?lat=39.794054&lon=-75.172523
 ParStaRd http://www.openstreetmap.org/?lat=39.803128&lon=-75.168859
 EveAve http://www.openstreetmap.org/?lat=39.824709&lon=-75.160418
 CR551_S http://www.openstreetmap.org/?lat=39.832896&lon=-75.157068
-DelSt http://www.openstreetmap.org/?lat=39.838129&lon=-75.153163
-RedBankAve http://www.openstreetmap.org/?lat=39.843137&lon=-75.149263
+CR663 http://www.openstreetmap.org/?lat=39.835436&lon=-75.155204
+CR534/640 +DelSt http://www.openstreetmap.org/?lat=39.838179&lon=-75.153155
+CR644 +RedBankAve http://www.openstreetmap.org/?lat=39.843209&lon=-75.149352
 CR551_N http://www.openstreetmap.org/?lat=39.850723&lon=-75.143083
 HesAve http://www.openstreetmap.org/?lat=39.851893&lon=-75.142485
 I-295 http://www.openstreetmap.org/?lat=39.859945&lon=-75.137199

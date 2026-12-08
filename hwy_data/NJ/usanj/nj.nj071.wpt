@@ -1,6 +1,6 @@
 NJ35_S http://www.openstreetmap.org/?lat=40.109687&lon=-74.059007
 SeaGirtAve http://www.openstreetmap.org/?lat=40.130499&lon=-74.043630
-CR524 http://www.openstreetmap.org/?lat=40.158328&lon=-74.035521
+CR524 http://www.openstreetmap.org/?lat=40.158343&lon=-74.035578
 18thAve http://www.openstreetmap.org/?lat=40.169483&lon=-74.033311
 NJ35_BelS http://www.openstreetmap.org/?lat=40.178334&lon=-74.031163
 NJ35_BelN http://www.openstreetmap.org/?lat=40.182068&lon=-74.027585
@@ -17,6 +17,6 @@ ParkAve http://www.openstreetmap.org/?lat=40.270605&lon=-74.002192
 CedAve_E http://www.openstreetmap.org/?lat=40.281744&lon=-74.003354
 MonRd_S http://www.openstreetmap.org/?lat=40.283563&lon=-74.018511
 NJ36 http://www.openstreetmap.org/?lat=40.295458&lon=-74.029044
-CR537_E http://www.openstreetmap.org/?lat=40.304240&lon=-74.038477
-CR547 http://www.openstreetmap.org/?lat=40.304733&lon=-74.042436
-NJ35/537 http://www.openstreetmap.org/?lat=40.304641&lon=-74.059747
+CR547_N +CR537_E http://www.openstreetmap.org/?lat=40.304250&lon=-74.038397
+CR547_S +CR547 http://www.openstreetmap.org/?lat=40.304729&lon=-74.042412
+NJ35_N +NJ35/537 http://www.openstreetmap.org/?lat=40.304641&lon=-74.059747
